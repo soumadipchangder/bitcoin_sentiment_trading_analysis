@@ -1,0 +1,12 @@
+{
+  "name": "bitcoin-sentiment-dashboard",
+  "version": "1.0.0",
+  "description": "Professional Bitcoin Sentiment Analysis Dashboard",
+  "scripts": {
+    "start": "python -m http.server 8000 --directory web",
+    "dev": "python -m http.server 3000 --directory web"
+  },
+  "keywords": ["bitcoin", "sentiment", "trading", "analysis"],
+  "author": "Bitcoin Analytics Team",
+  "license": "MIT"
+}

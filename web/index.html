@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Sentiment Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>🚀 BTC Analytics</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">📊 Dashboard</a></li>
+                <li><a href="#sentiment" class="nav-link">💭 Sentiment</a></li>
+                <li><a href="#performance" class="nav-link">🏆 Performance</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Bitcoin Sentiment & Trading Analysis</h1>
+                <p>Professional Cryptocurrency Market Intelligence</p>
+            </header>
+
+            <section id="home" class="section active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>1,247</h3>
+                        <p>Total Traders</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>64.2%</h3>
+                        <p>Profitable Rate</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>$2.4M</h3>
+                        <p>Total PnL</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>58.7%</h3>
+                        <p>Avg Win Rate</p>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h2>Fear & Greed Index Timeline</h2>
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+            </section>
+
+            <section id="sentiment" class="section">
+                <h2>Sentiment Analysis</h2>
+                <div class="chart-container">
+                    <h3>Sentiment Distribution</h3>
+                    <canvas id="sentimentDistribution"></canvas>
+                </div>
+                <div class="insights">
+                    <div class="insight-card">
+                        <h4>💡 Key Insight</h4>
+                        <p>Extreme fear periods show 58% higher win rates for contrarian strategies</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="performance" class="section">
+                <h2>Trading Performance</h2>
+                <div class="leaderboard">
+                    <h3>Top Performers</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Rank</th><th>Trader</th><th>PnL</th><th>Win Rate</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>trader_001</td><td class="positive">$15,420</td><td>68%</td></tr>
+                            <tr><td>2</td><td>trader_002</td><td class="positive">$12,890</td><td>62%</td></tr>
+                            <tr><td>3</td><td>trader_003</td><td class="positive">$9,560</td><td>59%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

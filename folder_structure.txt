@@ -1,0 +1,29 @@
+bitcoin_sentiment_trading_analysis/
+├── main.py
+├── run.py  
+├── requirements.txt
+├── README.md
+├── setup.py
+├── package.json
+├── vercel.json
+├── LICENSE
+├── .gitignore
+├── start.bat
+├── start.sh
+├── src/
+│   ├── __init__.py
+│   ├── data_loader.py
+│   ├── sentiment_analyzer.py
+│   ├── performance_metrics.py
+│   ├── correlation_analysis.py
+│   └── visualizer.py
+├── web/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+├── data/
+├── output/
+│   ├── charts/
+│   ├── reports/
+│   └── data/
+└── notebooks/
